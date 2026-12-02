@@ -1,0 +1,10 @@
+{
+    "port": 8765,
+    "ollama_url": "http://127.0.0.1:11434",
+    "ollama_model": "qwen2.5:1.5b",
+    "tts_model": "turbo",
+    "lookahead_seconds": 300,
+    "annotate_batch": 16,
+    "separate_chunk": 1,
+    "separate_margin": 0.55
+}

@@ -1,0 +1,635 @@
+{
+  "source": "VCTK corpus (CSTR, University of Edinburgh), CC BY 4.0, https://datashare.ed.ac.uk/handle/10283/3443",
+  "voices": {
+    "p225": {
+      "gender": "F",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 180.8,
+      "seconds": 12.0
+    },
+    "p226": {
+      "gender": "M",
+      "age": "22",
+      "accent": "English",
+      "pitch_hz": 133.9,
+      "seconds": 12.0
+    },
+    "p227": {
+      "gender": "M",
+      "age": "38",
+      "accent": "English",
+      "pitch_hz": 112.0,
+      "seconds": 12.0
+    },
+    "p228": {
+      "gender": "F",
+      "age": "22",
+      "accent": "English",
+      "pitch_hz": 210.1,
+      "seconds": 12.0
+    },
+    "p229": {
+      "gender": "F",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 191.6,
+      "seconds": 12.0
+    },
+    "p230": {
+      "gender": "F",
+      "age": "22",
+      "accent": "English",
+      "pitch_hz": 200.7,
+      "seconds": 12.0
+    },
+    "p231": {
+      "gender": "F",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 191.6,
+      "seconds": 12.0
+    },
+    "p232": {
+      "gender": "M",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 119.3,
+      "seconds": 12.0
+    },
+    "p233": {
+      "gender": "F",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 223.3,
+      "seconds": 12.0
+    },
+    "p234": {
+      "gender": "F",
+      "age": "22",
+      "accent": "Scottish",
+      "pitch_hz": 280.5,
+      "seconds": 12.0
+    },
+    "p236": {
+      "gender": "F",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 223.8,
+      "seconds": 12.0
+    },
+    "p237": {
+      "gender": "M",
+      "age": "22",
+      "accent": "Scottish",
+      "pitch_hz": 78.1,
+      "seconds": 11.2
+    },
+    "p238": {
+      "gender": "F",
+      "age": "22",
+      "accent": "NorthernIrish",
+      "pitch_hz": 216.9,
+      "seconds": 12.0
+    },
+    "p239": {
+      "gender": "F",
+      "age": "22",
+      "accent": "English",
+      "pitch_hz": 203.0,
+      "seconds": 11.7
+    },
+    "p240": {
+      "gender": "F",
+      "age": "21",
+      "accent": "English",
+      "pitch_hz": 249.9,
+      "seconds": 11.8
+    },
+    "p241": {
+      "gender": "M",
+      "age": "21",
+      "accent": "Scottish",
+      "pitch_hz": 119.0,
+      "seconds": 12.0
+    },
+    "p243": {
+      "gender": "M",
+      "age": "22",
+      "accent": "English",
+      "pitch_hz": 121.4,
+      "seconds": 12.0
+    },
+    "p244": {
+      "gender": "F",
+      "age": "22",
+      "accent": "English",
+      "pitch_hz": 222.6,
+      "seconds": 11.2
+    },
+    "p245": {
+      "gender": "M",
+      "age": "25",
+      "accent": "Irish",
+      "pitch_hz": 92.5,
+      "seconds": 11.5
+    },
+    "p246": {
+      "gender": "M",
+      "age": "22",
+      "accent": "Scottish",
+      "pitch_hz": 103.3,
+      "seconds": 12.0
+    },
+    "p247": {
+      "gender": "M",
+      "age": "22",
+      "accent": "Scottish",
+      "pitch_hz": 133.9,
+      "seconds": 12.0
+    },
+    "p248": {
+      "gender": "F",
+      "age": "23",
+      "accent": "Indian",
+      "pitch_hz": 227.8,
+      "seconds": 12.0
+    },
+    "p249": {
+      "gender": "F",
+      "age": "22",
+      "accent": "Scottish",
+      "pitch_hz": 175.7,
+      "seconds": 12.0
+    },
+    "p250": {
+      "gender": "F",
+      "age": "22",
+      "accent": "English",
+      "pitch_hz": 188.3,
+      "seconds": 12.0
+    },
+    "p251": {
+      "gender": "M",
+      "age": "26",
+      "accent": "Indian",
+      "pitch_hz": 109.4,
+      "seconds": 12.0
+    },
+    "p252": {
+      "gender": "M",
+      "age": "22",
+      "accent": "Scottish",
+      "pitch_hz": 118.3,
+      "seconds": 12.0
+    },
+    "p253": {
+      "gender": "F",
+      "age": "22",
+      "accent": "Welsh",
+      "pitch_hz": 237.2,
+      "seconds": 12.0
+    },
+    "p254": {
+      "gender": "M",
+      "age": "21",
+      "accent": "English",
+      "pitch_hz": 79.3,
+      "seconds": 12.0
+    },
+    "p255": {
+      "gender": "M",
+      "age": "19",
+      "accent": "Scottish",
+      "pitch_hz": 157.4,
+      "seconds": 11.9
+    },
+    "p256": {
+      "gender": "M",
+      "age": "24",
+      "accent": "English",
+      "pitch_hz": 93.1,
+      "seconds": 11.7
+    },
+    "p257": {
+      "gender": "F",
+      "age": "24",
+      "accent": "English",
+      "pitch_hz": 203.0,
+      "seconds": 12.0
+    },
+    "p258": {
+      "gender": "M",
+      "age": "22",
+      "accent": "English",
+      "pitch_hz": 128.6,
+      "seconds": 11.1
+    },
+    "p259": {
+      "gender": "M",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 125.7,
+      "seconds": 12.0
+    },
+    "p260": {
+      "gender": "M",
+      "age": "21",
+      "accent": "Scottish",
+      "pitch_hz": 103.3,
+      "seconds": 12.0
+    },
+    "p261": {
+      "gender": "F",
+      "age": "26",
+      "accent": "NorthernIrish",
+      "pitch_hz": 217.6,
+      "seconds": 12.0
+    },
+    "p262": {
+      "gender": "F",
+      "age": "23",
+      "accent": "Scottish",
+      "pitch_hz": 164.9,
+      "seconds": 12.0
+    },
+    "p263": {
+      "gender": "M",
+      "age": "22",
+      "accent": "Scottish",
+      "pitch_hz": 98.6,
+      "seconds": 12.0
+    },
+    "p264": {
+      "gender": "F",
+      "age": "23",
+      "accent": "Scottish",
+      "pitch_hz": 198.3,
+      "seconds": 12.0
+    },
+    "p265": {
+      "gender": "F",
+      "age": "23",
+      "accent": "Scottish",
+      "pitch_hz": 200.7,
+      "seconds": 12.0
+    },
+    "p266": {
+      "gender": "F",
+      "age": "22",
+      "accent": "Irish",
+      "pitch_hz": 242.8,
+      "seconds": 12.0
+    },
+    "p267": {
+      "gender": "F",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 183.5,
+      "seconds": 11.9
+    },
+    "p268": {
+      "gender": "F",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 207.7,
+      "seconds": 12.0
+    },
+    "p270": {
+      "gender": "M",
+      "age": "21",
+      "accent": "English",
+      "pitch_hz": 110.7,
+      "seconds": 12.0
+    },
+    "p271": {
+      "gender": "M",
+      "age": "19",
+      "accent": "Scottish",
+      "pitch_hz": 115.9,
+      "seconds": 11.3
+    },
+    "p272": {
+      "gender": "M",
+      "age": "23",
+      "accent": "Scottish",
+      "pitch_hz": 115.9,
+      "seconds": 12.0
+    },
+    "p273": {
+      "gender": "M",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 141.9,
+      "seconds": 12.0
+    },
+    "p274": {
+      "gender": "M",
+      "age": "22",
+      "accent": "English",
+      "pitch_hz": 92.5,
+      "seconds": 12.0
+    },
+    "p275": {
+      "gender": "M",
+      "age": "23",
+      "accent": "Scottish",
+      "pitch_hz": 100.6,
+      "seconds": 11.6
+    },
+    "p269": {
+      "gender": "F",
+      "age": "20",
+      "accent": "English",
+      "pitch_hz": 203.0,
+      "seconds": 12.0
+    },
+    "p276": {
+      "gender": "F",
+      "age": "24",
+      "accent": "English",
+      "pitch_hz": 212.6,
+      "seconds": 11.2
+    },
+    "p277": {
+      "gender": "F",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 209.2,
+      "seconds": 12.0
+    },
+    "p278": {
+      "gender": "M",
+      "age": "22",
+      "accent": "English",
+      "pitch_hz": 112.6,
+      "seconds": 12.0
+    },
+    "p279": {
+      "gender": "M",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 113.9,
+      "seconds": 11.0
+    },
+    "p280": {
+      "gender": "F",
+      "age": "25",
+      "accent": "Unknown",
+      "pitch_hz": 169.7,
+      "seconds": 12.0
+    },
+    "p281": {
+      "gender": "M",
+      "age": "29",
+      "accent": "Scottish",
+      "pitch_hz": 92.0,
+      "seconds": 12.0
+    },
+    "p282": {
+      "gender": "F",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 174.2,
+      "seconds": 11.6
+    },
+    "p283": {
+      "gender": "F",
+      "age": "24",
+      "accent": "Irish",
+      "pitch_hz": 199.5,
+      "seconds": 12.0
+    },
+    "p284": {
+      "gender": "M",
+      "age": "20",
+      "accent": "Scottish",
+      "pitch_hz": 111.3,
+      "seconds": 11.6
+    },
+    "p285": {
+      "gender": "M",
+      "age": "21",
+      "accent": "Scottish",
+      "pitch_hz": 122.1,
+      "seconds": 12.0
+    },
+    "p286": {
+      "gender": "M",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 142.7,
+      "seconds": 12.0
+    },
+    "p287": {
+      "gender": "M",
+      "age": "23",
+      "accent": "English",
+      "pitch_hz": 97.5,
+      "seconds": 11.4
+    },
+    "p288": {
+      "gender": "F",
+      "age": "22",
+      "accent": "Irish",
+      "pitch_hz": 198.3,
+      "seconds": 12.0
+    },
+    "p292": {
+      "gender": "M",
+      "age": "23",
+      "accent": "NorthernIrish",
+      "pitch_hz": 102.1,
+      "seconds": 12.0
+    },
+    "p293": {
+      "gender": "F",
+      "age": "22",
+      "accent": "NorthernIrish",
+      "pitch_hz": 169.7,
+      "seconds": 12.0
+    },
+    "p294": {
+      "gender": "F",
+      "age": "33",
+      "accent": "American",
+      "pitch_hz": 167.5,
+      "seconds": 12.0
+    },
+    "p295": {
+      "gender": "F",
+      "age": "23",
+      "accent": "Irish",
+      "pitch_hz": 190.5,
+      "seconds": 12.0
+    },
+    "p297": {
+      "gender": "F",
+      "age": "20",
+      "accent": "American",
+      "pitch_hz": 176.7,
+      "seconds": 11.8
+    },
+    "p298": {
+      "gender": "M",
+      "age": "19",
+      "accent": "Irish",
+      "pitch_hz": 110.0,
+      "seconds": 12.0
+    },
+    "p299": {
+      "gender": "F",
+      "age": "25",
+      "accent": "American",
+      "pitch_hz": 170.7,
+      "seconds": 11.1
+    },
+    "p300": {
+      "gender": "F",
+      "age": "23",
+      "accent": "American",
+      "pitch_hz": 174.7,
+      "seconds": 12.0
+    },
+    "p301": {
+      "gender": "F",
+      "age": "23",
+      "accent": "American",
+      "pitch_hz": 175.7,
+      "seconds": 11.5
+    },
+    "p302": {
+      "gender": "M",
+      "age": "20",
+      "accent": "Canadian",
+      "pitch_hz": 112.0,
+      "seconds": 12.0
+    },
+    "p303": {
+      "gender": "F",
+      "age": "24",
+      "accent": "Canadian",
+      "pitch_hz": 215.1,
+      "seconds": 12.0
+    },
+    "p304": {
+      "gender": "M",
+      "age": "22",
+      "accent": "NorthernIrish",
+      "pitch_hz": 86.6,
+      "seconds": 12.0
+    },
+    "p305": {
+      "gender": "F",
+      "age": "19",
+      "accent": "American",
+      "pitch_hz": 249.9,
+      "seconds": 12.0
+    },
+    "p306": {
+      "gender": "F",
+      "age": "21",
+      "accent": "American",
+      "pitch_hz": 194.6,
+      "seconds": 12.0
+    },
+    "p307": {
+      "gender": "F",
+      "age": "23",
+      "accent": "Canadian",
+      "pitch_hz": 260.2,
+      "seconds": 11.5
+    },
+    "p308": {
+      "gender": "F",
+      "age": "18",
+      "accent": "American",
+      "pitch_hz": 178.8,
+      "seconds": 12.0
+    },
+    "p310": {
+      "gender": "F",
+      "age": "21",
+      "accent": "American",
+      "pitch_hz": 240.0,
+      "seconds": 11.5
+    },
+    "p311": {
+      "gender": "M",
+      "age": "21",
+      "accent": "American",
+      "pitch_hz": 102.1,
+      "seconds": 11.5
+    },
+    "p312": {
+      "gender": "F",
+      "age": "19",
+      "accent": "Canadian",
+      "pitch_hz": 227.8,
+      "seconds": 11.5
+    },
+    "p316": {
+      "gender": "M",
+      "age": "20",
+      "accent": "Canadian",
+      "pitch_hz": 81.0,
+      "seconds": 12.0
+    },
+    "p326": {
+      "gender": "M",
+      "age": "26",
+      "accent": "Australian",
+      "pitch_hz": 77.7,
+      "seconds": 11.9
+    },
+    "p334": {
+      "gender": "M",
+      "age": "18",
+      "accent": "American",
+      "pitch_hz": 70.0,
+      "seconds": 12.0
+    },
+    "p345": {
+      "gender": "M",
+      "age": "22",
+      "accent": "American",
+      "pitch_hz": 92.3,
+      "seconds": 12.0
+    },
+    "p347": {
+      "gender": "M",
+      "age": "26",
+      "accent": "SouthAfrican",
+      "pitch_hz": 78.6,
+      "seconds": 12.0
+    },
+    "p360": {
+      "gender": "M",
+      "age": "19",
+      "accent": "American",
+      "pitch_hz": 96.4,
+      "seconds": 11.5
+    },
+    "p363": {
+      "gender": "M",
+      "age": "22",
+      "accent": "Canadian",
+      "pitch_hz": 104.3,
+      "seconds": 12.0
+    },
+    "p364": {
+      "gender": "M",
+      "age": "23",
+      "accent": "Irish",
+      "pitch_hz": 91.8,
+      "seconds": 11.0
+    },
+    "p374": {
+      "gender": "M",
+      "age": "28",
+      "accent": "Australian",
+      "pitch_hz": 104.3,
+      "seconds": 11.6
+    }
+  }
+}

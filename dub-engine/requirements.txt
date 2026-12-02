@@ -1,0 +1,11 @@
+chatterbox-tts==0.1.7
+fastapi>=0.110
+uvicorn>=0.29
+requests
+soundfile
+setuptools<81
+demucs==4.0.1
+websockets>=12
+audiotsm
+panns_inference
+librosa

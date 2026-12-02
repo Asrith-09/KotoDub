@@ -1,0 +1,21 @@
+# Quick checks on every push and pull request.
+name: Check
+on: [push, pull_request]
+jobs:
+  scripts:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: PowerShell scripts parse
+        shell: pwsh
+        run: |
+          $errors = $null
+          foreach ($f in Get-ChildItem installer\*.ps1) {
+            [System.Management.Automation.Language.Parser]::ParseFile($f.FullName, [ref]$null, [ref]$errors) | Out-Null
+            if ($errors) { $errors | ForEach-Object { Write-Error "$($f.Name): $_" }; exit 1 }
+          }
+      - name: Python engine compiles
+        run: python -m compileall -q dub-engine
+      - name: Extension manifest is valid JSON
+        shell: pwsh
+        run: Get-Content extension\manifest.json -Raw | ConvertFrom-Json | Out-Null

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KotoDub privacy</title>
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="img/icon.png" alt="">KotoDub</a>
+    <a href="guide.html">Install guide</a>
+    <a href="https://github.com/Asrith-09/KotoDub">GitHub</a>
+  </nav>
+  <h1 style="font-size:36px">Privacy</h1>
+  <p class="small">Last updated December 2026</p>
+  <section style="padding-top:10px">
+    <h2>The short version</h2>
+    <p>KotoDub runs on your own computer. It has no servers, no accounts and no analytics. We never see what you watch.</p>
+    <h2>What stays on your computer</h2>
+    <ul>
+      <li>The audio of the video you are watching. It is processed by the KotoDub engine on your PC and never uploaded.</li>
+      <li>The episode's subtitles, the character list and the voices made for them.</li>
+      <li>Prepared episodes, kept in the app folder and deleted after you watch them or after 14 days.</li>
+      <li>Your settings, and any API key you enter (stored only in the app folder, never shown or logged).</li>
+    </ul>
+    <h2>What can leave your computer, and only if you choose it</h2>
+    <ul>
+      <li><b>API key translation (optional):</b> the subtitle text of the episode is sent to the translation service you picked, under its own privacy policy.</li>
+      <li><b>Cloud voice (optional, experimental):</b> the English dub lines and short acting notes are sent to OpenRouter to make the voices.</li>
+      <li><b>Setup and updates:</b> the installer downloads software and models from their official sources (Ollama, Python packages, Hugging Face). Those sites see a normal download request.</li>
+    </ul>
+    <h2>Permissions the Chrome extension uses</h2>
+    <ul>
+      <li><b>Access to crunchyroll.com:</b> to read the episode's subtitles and play the English voice over the video.</li>
+      <li><b>Access to 127.0.0.1 (your own PC):</b> to talk to the KotoDub engine and Ollama running on your computer.</li>
+      <li><b>tabCapture and offscreen:</b> for the optional listening mode, which hears the tab's audio on your PC.</li>
+      <li><b>storage, scripting, alarms:</b> to remember your settings and run the dub on the page.</li>
+    </ul>
+    <h2>Questions</h2>
+    <p>Open an issue on <a href="https://github.com/Asrith-09/KotoDub/issues">GitHub</a>. All the code is public, so you can check every claim on this page.</p>
+  </section>
+  <footer>KotoDub is not affiliated with Crunchyroll or any studio.</footer>
+</div>
+</body>
+</html>

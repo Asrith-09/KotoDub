@@ -1,0 +1,42 @@
+# On every tag like v1.0.0: build KotoDub-Setup.exe and a zip, and attach both to a GitHub Release.
+name: Release
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check PowerShell scripts parse
+        shell: pwsh
+        run: |
+          $errors = $null
+          foreach ($f in Get-ChildItem installer\*.ps1) {
+            [System.Management.Automation.Language.Parser]::ParseFile($f.FullName, [ref]$null, [ref]$errors) | Out-Null
+            if ($errors) { $errors | ForEach-Object { Write-Error "$($f.Name): $_" }; exit 1 }
+          }
+      - name: Build Setup.exe (Inno Setup is preinstalled on windows-latest)
+        shell: pwsh
+        run: |
+          $v = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME.TrimStart('v') } else { '0.0.0-dev' }
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DMyAppVersion=$v" installer\KotoDub.iss
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+      - name: Build zip
+        shell: pwsh
+        run: Compress-Archive -Path extension, dub-engine, installer, Install-KotoDub.bat, LICENSE, CREDITS.md, README.md -DestinationPath dist\KotoDub.zip
+      - uses: softprops/action-gh-release@v2
+        if: github.ref_type == 'tag'
+        with:
+          files: |
+            dist/KotoDub-Setup.exe
+            dist/KotoDub.zip
+          generate_release_notes: true
+      - uses: actions/upload-artifact@v4
+        if: github.ref_type != 'tag'
+        with:
+          name: KotoDub-build
+          path: dist/
