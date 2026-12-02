@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KotoDub: free English dub for anime</title>
+<meta name="description" content="KotoDub gives subtitled Japanese anime a natural English dub, made on your own PC while you watch. Free, open source, private.">
+<meta property="og:title" content="KotoDub: free English dub for anime">
+<meta property="og:description" content="Every character gets their own English voice. Runs on your PC, free and open source.">
+<meta property="og:image" content="https://asrith-09.github.io/KotoDub/img/social.png">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="img/icon.png" alt="">KotoDub</a>
+    <a href="guide.html">Install guide</a>
+    <a class="hide-sm" href="#faq">FAQ</a>
+    <a href="https://github.com/Asrith-09/KotoDub">GitHub</a>
+  </nav>
+
+  <header class="hero">
+    <h1>Watch any subtitled anime<br>with an <em>English dub</em></h1>
+    <p>A voice for every character. Music stays. Runs free on your PC.</p>
+    <div class="btns">
+      <a class="btn" href="https://github.com/Asrith-09/KotoDub/releases/latest/download/KotoDub-Setup.exe">⬇ Download for Windows</a>
+      <a class="btn ghost" href="guide.html">Picture guide</a>
+    </div>
+    <p class="small" style="margin-top:14px">Windows 10/11 · Chrome or Edge · NVIDIA graphics card recommended · Crunchyroll for now</p>
+    <div class="badges"><span class="badge">Free forever</span><span class="badge">Open source (MIT)</span><span class="badge">No account</span><span class="badge">Audio never leaves your PC</span></div>
+  </header>
+
+  <!-- DEMO: replace with docs/img/demo.gif or a YouTube embed once recorded -->
+
+  <section>
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="card"><h3>🎭 A voice for every character</h3><p>Same voice for each character, all episode.</p></div>
+      <div class="card"><h3>😲 Real emotion</h3><p>Shouts, whispers, laughs and gasps come through.</p></div>
+      <div class="card"><h3>🎵 Keeps the music</h3><p>Japanese voices out, soundtrack in.</p></div>
+      <div class="card"><h3>⏱ On time</h3><p>Each line plays when its subtitle does.</p></div>
+      <div class="card"><h3>🔒 Private and free</h3><p>No cloud, no account, no subscription.</p></div>
+      <div class="card"><h3>✨ Best quality mode</h3><p>Prepare an episode ahead for the most human voices.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="flow">
+      <div class="card"><div class="n">1</div><h3>Reads</h3><p>the episode's official English subtitles</p></div>
+      <div class="card"><div class="n">2</div><h3>Rewrites</h3><p>them as spoken dub lines and works out who is talking (local AI)</p></div>
+      <div class="card"><div class="n">3</div><h3>Speaks</h3><p>each line with a matching voice and emotion</p></div>
+      <div class="card"><div class="n">4</div><h3>Mixes</h3><p>it over the music, with the Japanese voices removed</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Install in 3 steps</h2>
+    <div class="flow">
+      <div class="card"><div class="n">1</div><h3>Download</h3><p><a href="https://github.com/Asrith-09/KotoDub/releases/latest/download/KotoDub-Setup.exe">KotoDub-Setup.exe</a> and run it</p></div>
+      <div class="card"><div class="n">2</div><h3>Wait</h3><p>while it downloads everything (20 to 60 minutes, once)</p></div>
+      <div class="card"><div class="n">3</div><h3>Add to Chrome</h3><p>3 clicks, shown <a href="guide.html#chrome">with pictures</a></p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Will it run on my PC?</h2>
+    <table>
+      <tr><th>Your PC</th><th>What you get</th></tr>
+      <tr><td>NVIDIA card with 6 GB or more</td><td>Best-quality voices (prepared ahead, about 2 hours per episode) and the live voice</td></tr>
+      <tr><td>NVIDIA card with 4 GB</td><td>The live voice. Optional "Best, low memory" mode: slower and lower quality.</td></tr>
+      <tr><td>No NVIDIA card</td><td>Works, but slowly. Not recommended yet.</td></tr>
+      <tr><td>Disk space</td><td>About 20 GB free</td></tr>
+      <tr><td>Streaming site</td><td>Crunchyroll with English subtitles. More sites are welcome as contributions.</td></tr>
+    </table>
+  </section>
+
+  <section id="faq">
+    <h2>Questions</h2>
+    <details><summary>Is it really free?</summary><p>Yes. It's open source under the MIT licence, and everything runs on your own PC. You can optionally paste your own translation API key for better translations (it doesn't make the voices faster), and that provider charges for it, usually a few cents per episode. An experimental paid cloud voice option also exists, but it hasn't been tested yet.</p></details>
+    <details><summary>Why does Chrome need "Developer mode"?</summary><p>KotoDub isn't in the Chrome Web Store yet, and Chrome only installs extensions from outside the store in Developer mode. It's a normal Chrome switch and the guide shows every click. A Web Store version is planned.</p></details>
+    <details><summary>Windows says "Windows protected your PC". Is it safe?</summary><p>That warning appears for new apps that aren't signed with a paid certificate. All the code is public on GitHub, so anyone can read exactly what the installer does. Click "More info" and then "Run anyway".</p></details>
+    <details><summary>How does it know if a character is a man, woman, boy or girl?</summary><p>From the subtitles: names, and how other lines talk about the character ("her", "Mr.", "-kun"). The Japanese voice's pitch only adds a "?" warning, because boys in anime are often voiced by women. If a character sounds wrong, pick the right type in the popup's <b>Characters</b> box and the voice changes at once.</p></details>
+    <details><summary>Does it send my audio or video anywhere?</summary><p>No. The audio is processed on your PC. If you choose the optional API key, only the subtitle text is sent to that service.</p></details>
+    <details><summary>Is this allowed by Crunchyroll?</summary><p>KotoDub isn't affiliated with Crunchyroll or any studio. It works only in your own logged-in browser, on content you're already watching. Streaming services' terms often restrict modifying their content, so use it for personal viewing only and at your own risk. Never use it to copy or share episodes.</p></details>
+    <details><summary>Can I help?</summary><p>Yes, please! Support for more sites, better voices, other languages, testing on different graphics cards and translations of this page are all welcome. See <a href="https://github.com/Asrith-09/KotoDub/blob/main/CONTRIBUTING.md">CONTRIBUTING</a>.</p></details>
+  </section>
+
+  <footer>
+    KotoDub is a free, open source hobby project, not affiliated with Crunchyroll or any studio. Code under the MIT licence.
+    Voices by <a href="https://github.com/resemble-ai/chatterbox">Chatterbox</a> and <a href="https://github.com/QwenLM/Qwen3-TTS">Qwen3-TTS</a>, music separation by <a href="https://github.com/facebookresearch/demucs">Demucs</a>, translation by <a href="https://ollama.com">Ollama</a>.
+    See <a href="https://github.com/Asrith-09/KotoDub/blob/main/CREDITS.md">all credits</a> and the <a href="privacy.html">privacy page</a>.
+  </footer>
+</div>
+</body>
+</html>

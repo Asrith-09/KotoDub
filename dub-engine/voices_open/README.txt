@@ -1,0 +1,1 @@
+Open mood clips made with Qwen3-TTS 1.7B VoiceDesign (Apache-2.0) from text descriptions of fictional voices; no real person was recorded or copied. Used only for the delivery (emotion) of the live voice.

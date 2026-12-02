@@ -1,0 +1,28 @@
+name: Install problem
+description: Setup or the Chrome extension isn't working
+labels: [install]
+body:
+  - type: markdown
+    attributes:
+      value: Sorry it's not working! Fill in what you can. You don't need to be technical.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Which step of the guide were you on, and what did you see? A screenshot helps a lot.
+    validations: {required: true}
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card
+      description: For example "NVIDIA RTX 3060 6 GB". Find it in Task Manager → Performance → GPU.
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options: [Chrome, Edge, Other]
+  - type: textarea
+    id: log
+    attributes:
+      label: Install log
+      description: Drag the files install.log and install-details.log from %LOCALAPPDATA%\KotoDub here (paste that path in File Explorer's address bar to find it).

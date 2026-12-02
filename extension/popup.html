@@ -1,0 +1,151 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>KotoDub</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>KotoDub</h1>
+  </header>
+
+  <!-- Start / Stop with one short status line -->
+  <button id="toggle" class="primary">Start English dub</button>
+  <div id="status" class="status idle">Play an episode, then press Start.</div>
+  <div id="prepLine" class="hint"></div>
+  <section id="lines" class="lines" hidden></section>
+
+  <!-- Voice -->
+  <section class="card">
+    <div class="title">Voice <span class="i" tabindex="0">i</span>
+      <span class="tip" hidden>Best: the most human voices, made on your graphics card ahead of time (about 2 hours per
+        episode, 6 GB or more of video memory). Until an episode is ready it plays in the live voice.
+        Fast: live voice only, works on 4 GB cards.
+        Best, low memory: optional for 4-5 GB cards, slower and lower quality (about 14 s per line; rated 3.3 of 5 against
+        4.6 for the full model in our test; some voices come out flat or wrong).
+        Cloud: experimental and paid (needs an OpenRouter key); it stops by itself before $1 per episode and has not been
+        tested with the real service yet.</span></div>
+    <label class="radio"><input type="radio" name="vq" value="best"> <span>Best (6 GB card)</span></label>
+    <label class="radio"><input type="radio" name="vq" value="fast"> <span>Fast (4 GB card)</span></label>
+    <label class="radio" id="lowRow" hidden><input type="radio" name="vq" value="best_low"> <span>Best, low memory (slower, lower quality)</span></label>
+    <label class="radio" id="cloudRow"><input type="radio" name="vq" value="cloud"> <span>Cloud, paid (experimental)</span></label>
+    <div id="pcLine" class="hint"></div>
+  </section>
+
+  <!-- Translation -->
+  <section class="card">
+    <div class="title">Translation <span class="i" tabindex="0">i</span>
+      <span class="tip" hidden>This PC: free, uses Ollama. API key: usually better wording. Only subtitle text is sent.
+        Translation only; it does not change the voices or their speed.</span></div>
+    <label class="radio"><input type="radio" name="tr" value="local"> <span>This PC</span></label>
+    <label class="radio"><input type="radio" name="tr" value="api"> <span>API key</span></label>
+    <div id="trLocal" class="hint"></div>
+  </section>
+
+  <!-- one API key for everything -->
+  <section id="keyRow" class="card">
+    <div class="title">API key <span class="i" tabindex="0">i</span>
+      <span class="tip" hidden>One key for everything. An OpenRouter key works for translation and the cloud voice; a
+        DeepSeek key works for translation. Stored only in the engine folder, never shown again.</span></div>
+    <div id="keyEdit" class="row"><input id="apiKey" type="password" placeholder="Paste key" autocomplete="off" spellcheck="false">
+      <button id="apiSave" type="button">Save</button></div>
+    <div id="keySaved" class="row" hidden><span id="keyKind">Key saved</span> · <a href="#" id="keyRemove">Remove</a></div>
+    <div id="keyOut" class="hint"></div>
+  </section>
+
+  <!-- Best quality preparation -->
+  <section id="prepBox" class="card">
+    <div class="row"><button id="prepBtn" type="button">Prepare this episode</button>
+      <span class="i" tabindex="0">i</span>
+      <span class="tip" hidden>Makes the best voices on your graphics card, about 2 hours per episode. It runs in the
+        background and pauses while you watch. "Stay ahead" also prepares the next episodes of the show you are watching,
+        and stops 30 minutes after you stop watching.</span></div>
+    <div id="prepOut" class="hint"></div>
+    <div id="prepQueue"></div>
+    <div class="row">
+      <button id="prepPause" type="button">Pause</button>
+      <label class="inline">Stay ahead
+        <select id="prepAhead"><option value="0">off</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+      </label>
+    </div>
+  </section>
+
+  <!-- Characters -->
+  <details id="castBox">
+    <summary>Characters</summary>
+    <div id="castList" style="font-size:12px"><em>Start the dub to see the characters.</em></div>
+  </details>
+
+  <!-- Advanced: everything else -->
+  <details id="advanced">
+    <summary>Advanced</summary>
+    <div id="advInfo" class="hint" style="white-space:pre-wrap"></div>
+    <div id="cloudCost" class="hint"></div>
+    <div class="row"><button id="trTest" type="button">Test translation</button><span id="trOut" class="hint"></span></div>
+    <label>Mode
+      <select id="mode">
+        <option value="auto">Auto: subtitle dub on Crunchyroll if the Dub Engine runs, else listening</option>
+        <option value="subs">Subtitle dub only</option>
+        <option value="listen">Listening mode (any site, 2 to 4 s behind)</option>
+      </select>
+    </label>
+    <label>Listening mode quality
+      <select id="quality">
+        <option value="better">Better (graphics card with 4 GB or more)</option>
+        <option value="fast">Fast (older or weaker computers)</option>
+      </select>
+    </label>
+    <label>Listening mode translation
+      <select id="engine">
+        <option value="ollama">Ollama on this PC</option>
+        <option value="chrome">Chrome's built-in translator</option>
+        <option value="whisper">Speech model only</option>
+      </select>
+    </label>
+    <label id="ollamaRow">Ollama model
+      <input id="ollamaModel" type="text" placeholder="qwen2.5:3b" spellcheck="false">
+    </label>
+    <label>Voice removal
+      <select id="voiceRemoval">
+        <option value="lookahead">Automatic (recommended)</option>
+        <option value="ai">Live AI only (background about 1.5 s late)</option>
+        <option value="filter">Filter only (no delay, some Japanese may remain)</option>
+      </select>
+    </label>
+    <label>Background music and effects volume <span id="origVal"></span>
+      <input id="originalVolume" type="range" min="0" max="1" step="0.05">
+      <small id="bgHint" hidden style="color:#f47521">Background is almost muted. Try 60%.</small>
+    </label>
+    <label id="duckRow">Japanese voices left in (0% = removed) <span id="duckVal"></span>
+      <input id="duckVolume" type="range" min="0" max="1" step="0.05">
+    </label>
+    <label>Voice speed <span id="rateVal"></span>
+      <input id="rate" type="range" min="0.8" max="1.6" step="0.05">
+    </label>
+    <label>Voice timing <span id="offsetVal"></span>
+      <input id="voiceOffset" type="range" min="-0.5" max="0.5" step="0.05">
+    </label>
+    <label class="check"><input id="prepBackground" type="checkbox"> Keep a background music track when preparing</label>
+    <div class="hint">When on, "Prepare" first plays the episode once in a small muted window and keeps its music and
+      effects (voices removed), so a prepared episode needs no helper window. Private, kept only in the engine folder,
+      deleted after you watch the episode or after 14 days.</div>
+    <details id="compareBox" hidden>
+      <summary>Compare with the official English dub (developer tool)</summary>
+      <div style="font-size:12px">Plays 3 min Japanese, then 3 min official English, in small helper windows. Nothing is saved.</div>
+      <button id="compareBtn" type="button">Record and compare this scene</button>
+      <div id="compareOut" style="font-size:12px;white-space:pre-wrap"></div>
+    </details>
+  </details>
+
+  <!-- always on, no switch: auto-matched voices, kept reactions, no subtitle overlay -->
+  <div hidden>
+    <select id="voiceMode"><option value="auto">auto</option></select>
+    <label id="singleRow"><select id="kokoroVoice"></select></label>
+    <input id="keepReactions" type="checkbox" checked>
+    <input id="subtitles" type="checkbox">
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

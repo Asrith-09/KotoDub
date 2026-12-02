@@ -1,0 +1,49 @@
+:root{--bg:#fbf8f4;--card:#ffffff;--ink:#1d1b22;--muted:#5e5a66;--line:#e9e3da;--accent:#f26b1d;--accent-ink:#fff;--accent-soft:#fff1e6;--code:#f3efe9}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15131a;--card:#1f1c25;--ink:#f2eff6;--muted:#aaa4b4;--line:#322e3a;--accent:#ff8a3d;--accent-ink:#1a1206;--accent-soft:#2c2018;--code:#2a2631;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#15131a;--card:#1f1c25;--ink:#f2eff6;--muted:#aaa4b4;--line:#322e3a;--accent:#ff8a3d;--accent-ink:#1a1206;--accent-soft:#2c2018;--code:#2a2631;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;gap:18px;padding:18px 0}
+nav .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;margin-right:auto}
+nav .brand img{width:32px;height:32px;border-radius:8px}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 40px;text-align:center}
+.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{font-size:20px;color:var(--muted);max-width:680px;margin:0 auto 30px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--accent-ink);font-weight:700;padding:15px 26px;border-radius:12px;text-decoration:none;font-size:18px}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.small{font-size:14px;color:var(--muted)}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.badge{background:var(--accent-soft);color:var(--ink);border-radius:99px;padding:5px 12px;font-size:14px;font-weight:600}
+section{padding:40px 0}
+h2{font-size:30px;margin:0 0 20px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.flow{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
+.flow .card{flex:1 1 170px;text-align:center}
+.flow .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;margin-bottom:8px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+td,th{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:16px}
+tr:last-child td{border-bottom:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);margin:10px 0 0}
+code{background:var(--code);padding:2px 6px;border-radius:6px;font-size:.92em}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 40px;color:var(--muted);font-size:14px}
+/* guide */
+.step{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:28px 0;border-bottom:1px solid var(--line)}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:800;font-size:20px}
+.step h3{margin:6px 0 8px;font-size:22px}
+.step p,.step li{color:var(--muted)}
+.step img{width:100%;border-radius:12px;border:1px solid var(--line);margin-top:12px;background:#fff}
+.note{background:var(--accent-soft);border-radius:12px;padding:14px 18px;margin:14px 0;font-size:16px}
+.toc{display:flex;gap:8px;flex-wrap:wrap}
+.toc a{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px;text-decoration:none;color:var(--ink);font-size:15px}
+@media (max-width:600px){.step{grid-template-columns:1fr}.hero{padding:30px 0}nav a.hide-sm{display:none}}

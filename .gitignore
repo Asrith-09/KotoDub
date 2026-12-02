@@ -1,0 +1,58 @@
+# --- secrets and personal data: never publish ---
+dub-engine/api_key.txt
+dub-engine/translation.json
+**/*.key
+.env
+
+# --- per-user data made while watching (names, voices, timings, private audio) ---
+dub-engine/casts/
+dub-engine/labels/
+dub-engine/prepared/
+dub-engine/test_out/
+dub-engine/voices/pool/_shift/
+voicelab/ratings.json
+voicelab/renders/
+voicelab/refs_designed/
+voicelab/refs_designed_mood/
+voicelab/refs_ears/
+voicelab/dl/
+voicelab/measurements.json
+voicelab/similarity.json
+
+# --- logs ---
+*.log
+dub-engine/timing_rows.json
+
+# --- environments, caches, models (downloaded on first use) ---
+.venv/
+**/venv-*/
+__pycache__/
+*.pyc
+dub-engine/models/
+
+# --- backups and archives made during development ---
+*.bak
+*.r[0-9]*.bak
+*.zip
+english-dub-v2/
+voicelab/open_styles_raw/
+dub-engine/config.json
+dub-engine/venv-qwen/
+
+# --- non-commercial voice clips (Expresso, EARS): never publish ---
+dub-engine/voices/boy/
+dub-engine/voices/girl/
+dub-engine/voices/kid/
+dub-engine/voices/man/
+dub-engine/voices/old_man/
+dub-engine/voices/villain/
+dub-engine/voices/woman/
+dub-engine/voices/young_man/
+dub-engine/voices/_raw/
+dub-engine/voices/bank.json
+dub-engine/voices/pool/emb.npz
+dist/
+*.bak2
+dub-engine/openrouter_key.txt
+dub-engine/gemini_key.txt
+dub-engine/cloud.json

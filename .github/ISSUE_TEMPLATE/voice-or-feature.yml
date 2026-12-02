@@ -1,0 +1,9 @@
+name: Idea or wrong voice
+description: Suggest a feature, a new site, or report a voice that sounds wrong
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Tell us
+      description: For a wrong voice, include the show, episode and time.
+    validations: {required: true}

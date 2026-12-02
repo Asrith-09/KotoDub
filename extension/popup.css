@@ -1,0 +1,77 @@
+:root { color-scheme: light dark; --accent: #f47521; --bg: #fff; --fg: #1d1d1f; --muted: #6b6b70; --card: #f4f4f6; }
+@media (prefers-color-scheme: dark) { :root { --bg: #18181b; --fg: #f2f2f5; --muted: #a0a0a8; --card: #26262b; } }
+body { width: 360px; margin: 0; padding: 14px 16px; font: 13px/1.4 system-ui, sans-serif; background: var(--bg); color: var(--fg); }
+h1 { font-size: 17px; margin: 0; }
+.sub { margin: 2px 0 12px; color: var(--muted); }
+button.primary { width: 100%; padding: 10px; font-size: 14px; font-weight: 600; border: 0; border-radius: 8px; background: var(--accent); color: #fff; cursor: pointer; }
+button.primary.stop { background: #555; }
+button:disabled { opacity: .6; cursor: wait; }
+.status { margin: 10px 0; padding: 8px 10px; border-radius: 8px; background: var(--card); }
+.status.error { background: #fde8e8; color: #9b1c1c; }
+.status.running { border-left: 3px solid #22a35a; }
+.status.loading { border-left: 3px solid var(--accent); }
+.lines { max-height: 170px; overflow-y: auto; margin-bottom: 10px; }
+.line { padding: 6px 0; border-bottom: 1px solid var(--card); }
+.ja { color: var(--muted); font-size: 12px; }
+.en { font-weight: 500; }
+details { background: var(--card); border-radius: 8px; padding: 8px 10px; }
+summary { cursor: pointer; font-weight: 600; }
+label { display: block; margin-top: 10px; }
+label select, label input[type=range] { display: block; width: 100%; margin-top: 4px; }
+label.check { display: flex; gap: 6px; align-items: center; }
+label span { color: var(--muted); }
+.foot { color: var(--muted); font-size: 11px; margin: 10px 0 0; }
+[hidden] { display: none !important; }
+label input[type=text] { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 4px 6px; }
+.card { background: var(--card); border-radius: 8px; padding: 8px 10px; margin: 10px 0; }
+.card .title { font-weight: 600; margin-bottom: 4px; }
+label.radio { display: flex; gap: 6px; align-items: flex-start; margin-top: 4px; font-size: 12px; }
+label.radio input { margin-top: 2px; }
+.hint { color: var(--muted); font-size: 12px; margin-top: 4px; }
+.row { display: flex; gap: 6px; align-items: center; margin-top: 6px; flex-wrap: wrap; }
+.row input[type=password] { flex: 1; padding: 4px 6px; min-width: 0; }
+label.inline { display: flex; gap: 4px; align-items: center; margin: 0; font-size: 12px; }
+#castBox, #advanced { margin-top: 10px; }
+
+.trk { margin-top: 8px; padding: 6px 8px; border-radius: 6px; background: var(--bg); }
+.trk-head { display: flex; justify-content: space-between; gap: 6px; font-size: 12px; }
+.trk-state { color: var(--muted); }
+.trk.ready .trk-state { color: #16a34a; font-weight: 600; }
+.trk.failed .trk-state, .hint.err { color: #dc2626; }
+.trk.paused_watching .trk-state, .trk.paused_user .trk-state { color: #d97706; }
+.trk-bar { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+.trk-bar progress { flex: 1; height: 10px; accent-color: var(--accent); }
+.trk-pct { font-size: 12px; min-width: 34px; text-align: right; }
+#prepLine { margin: -4px 0 6px; }
+
+/* short front: "i" tips, the single key box, greyed cloud choice */
+header { margin-bottom: 10px; }
+.card .title { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.i { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; border-radius: 50%;
+     border: 1px solid var(--muted); color: var(--muted); font: italic 600 10px/1 Georgia, serif; cursor: pointer; user-select: none; }
+.i:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.tip { flex-basis: 100%; font-weight: 400; color: var(--muted); font-size: 12px; margin-top: 2px; }
+#prepBox .row .tip { flex-basis: 100%; }
+label.radio.off { opacity: .45; }
+#keyRow.want { outline: 2px solid var(--accent); }
+#prepQueue .trk:first-child { margin-top: 6px; }
+
+/* compact enough for Chrome's 600 px popup */
+body { padding: 12px 14px; }
+header { margin-bottom: 8px; }
+.status { margin: 8px 0 4px; padding: 6px 10px; }
+.card { margin: 8px 0; padding: 7px 10px; }
+label.radio { margin-top: 2px; }
+#castBox, #advanced { margin-top: 8px; padding: 6px 10px; }
+h1 { font-size: 15px; }
+header { margin-bottom: 6px; }
+button.primary { padding: 8px; }
+.card .title { margin-bottom: 2px; }
+.hint { margin-top: 2px; }
+#keyRow .title { margin-bottom: 0; }
+body { padding-bottom: 6px; } #prepBox .row:last-child { margin-top: 4px; }
+label.inline { white-space: nowrap; }
+
+.castrow { display: flex; gap: 6px; align-items: center; margin: 3px 0; }
+.castname { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.castrow.unsure .castname { color: #d97706; font-weight: 600; }

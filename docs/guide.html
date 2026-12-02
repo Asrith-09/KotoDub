@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KotoDub install guide</title>
+<meta name="description" content="Picture-by-picture guide to installing KotoDub on Windows and adding it to Chrome.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="img/icon.png" alt="">KotoDub</a>
+    <a href="guide.html">Install guide</a>
+    <a class="hide-sm" href="#problems">Problems?</a>
+    <a href="https://github.com/Asrith-09/KotoDub">GitHub</a>
+  </nav>
+
+  <header style="padding:24px 0 8px">
+    <h1 style="font-size:40px;margin:0 0 10px">Install guide</h1>
+    <p class="small" style="font-size:17px">No coding needed. Click where the red boxes are.</p>
+    <div class="toc"><a href="#download">1. Download</a><a href="#setup">2. Run setup</a><a href="#chrome">3. Add to Chrome</a><a href="#watch">4. Watch</a><a href="#problems">Problems</a></div>
+  </header>
+
+  <div class="step" id="download"><div class="n">1</div><div>
+    <h3>Download the installer</h3>
+
+    <p><a class="btn" href="https://github.com/Asrith-09/KotoDub/releases/latest/download/KotoDub-Setup.exe">⬇ Download KotoDub-Setup.exe</a></p>
+    <p class="small">Before you start, check that you have Windows 10 or 11, Google Chrome (or Edge) and about 20 GB of free disk space.
+      An NVIDIA graphics card is strongly recommended.</p>
+  </div></div>
+
+  <div class="step"><div class="n">2</div><div>
+    <h3>Open it. If Windows shows a blue warning, click "More info", then "Run anyway"</h3>
+    <p>Windows warns about all new unsigned apps. The code is public.</p>
+    <img src="img/2-smartscreen.webp" alt="Windows protected your PC dialog with More info and Run anyway highlighted" loading="lazy">
+  </div></div>
+
+  <div class="step" id="setup"><div class="n">3</div><div>
+    <h3>Click Next, Install, Finish, then wait for the black window</h3>
+    <p>A black window downloads the rest. <b>Leave it open</b> (20 to 60 minutes). If it asks a question, type <b>Y</b> or <b>N</b> and press Enter.</p>
+    <img src="img/3-setup-window.webp" alt="The setup window showing progress steps" loading="lazy">
+    <div class="note">Something went wrong? Run setup again. It picks up where it stopped.</div>
+  </div></div>
+
+  <div class="step" id="chrome"><div class="n">4</div><div>
+    <h3>Turn on "Developer mode"</h3>
+    <p>Chrome opens this page for you. If not, go to <code>chrome://extensions</code>.</p>
+    <img src="img/4-developer-mode.webp" alt="Chrome Extensions page with the Developer mode switch highlighted" loading="lazy">
+  </div></div>
+
+  <div class="step"><div class="n">5</div><div>
+    <h3>Click "Load unpacked"</h3>
+
+    <img src="img/5-load-unpacked.webp" alt="Load unpacked button highlighted" loading="lazy">
+  </div></div>
+
+  <div class="step"><div class="n">6</div><div>
+    <h3>Paste the folder and click "Select Folder"</h3>
+    <p>Setup already copied the folder for you.</p>
+    <img src="img/6-pick-folder.webp" alt="Folder picker with the address bar and Select Folder highlighted" loading="lazy">
+    <p class="small">If pasting doesn't work, type this into the address bar instead:
+      <code>%LOCALAPPDATA%\KotoDub\extension</code></p>
+  </div></div>
+
+  <div class="step"><div class="n">7</div><div>
+    <h3>Done: KotoDub shows up in the list</h3>
+
+    <img src="img/7-installed.webp" alt="KotoDub installed on the Extensions page" loading="lazy">
+  </div></div>
+
+  <div class="step"><div class="n">8</div><div>
+    <h3>Pin it to the toolbar</h3>
+
+    <img src="img/8-pin.webp" alt="Chrome extensions menu with the pin highlighted" loading="lazy">
+  </div></div>
+
+  <div class="step" id="watch"><div class="n">9</div><div>
+    <h3>Open an episode with Japanese audio and English subtitles</h3>
+
+    <img src="img/9-player-settings.webp" alt="Player settings with Japanese audio and English subtitles" loading="lazy">
+  </div></div>
+
+  <div class="step"><div class="n">10</div><div>
+    <h3>Click the KotoDub icon and press Start</h3>
+    <p>Want the best voices? Press <b>Prepare this episode</b> first. It takes about 2 hours and works in the background.</p>
+    <img src="img/10-popup.webp" alt="KotoDub popup with the Start button highlighted" loading="lazy" style="max-width:380px">
+    <div class="note">Next time: double-click <b>Start KotoDub</b> on your Desktop, then press Start.</div>
+  </div></div>
+
+  <section id="problems">
+    <h2>Problems?</h2>
+    <details><summary>The popup says the engine isn't running</summary><p>Double-click <b>Start KotoDub</b> on your Desktop, wait 30 seconds and try again. On the first start it can take a few minutes while it loads the voices.</p></details>
+    <details><summary>"Install Ollama or use an API key"</summary><p>Ollama isn't running. Open <b>Ollama</b> from the Start menu (its llama icon appears near the clock). Or choose "API key" under Translation and paste an OpenRouter or DeepSeek key into the API key box.</p></details>
+    <details><summary>Setup says it failed</summary><p>Read the yellow "What to do" line, fix that, then run setup again. If it still fails, <a href="https://github.com/Asrith-09/KotoDub/issues/new?template=install-problem.yml">open an issue</a> and attach <code>install.log</code> and <code>install-details.log</code> from <code>%LOCALAPPDATA%\KotoDub</code>.</p></details>
+    <details><summary>No English voice, but the video plays</summary><p>Check that the episode's subtitles are set to English in the player, and that you pressed Start on the same tab. Then reload the page and press Start again.</p></details>
+    <details><summary>Chrome shows "Disable developer mode extensions"</summary><p>Click the X or "Keep" to close it. Chrome sometimes shows this for extensions from outside the Web Store. If you click "Disable", turn KotoDub back on in <code>chrome://extensions</code>.</p></details>
+    <details><summary>How do I update?</summary><p>Download the new KotoDub-Setup.exe and run it. Your settings and prepared episodes are kept. Then click the round reload arrow on the KotoDub card in <code>chrome://extensions</code>.</p></details>
+    <details><summary>How do I uninstall?</summary><p>Windows Settings → Apps → KotoDub → Uninstall. Then click <b>Remove</b> on the KotoDub card in <code>chrome://extensions</code>.</p></details>
+  </section>
+
+  <footer>Still stuck? <a href="https://github.com/Asrith-09/KotoDub/issues">Ask on GitHub</a>. Someone will help.</footer>
+</div>
+</body>
+</html>
